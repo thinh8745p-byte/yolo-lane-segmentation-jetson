@@ -1,0 +1,16 @@
+# Cau hinh bo du lieu phan doan lan duong theo chuan YOLO Segmentation
+path: ../dataset
+train: images/train
+val: images/valid
+
+nc: 9
+names:
+  0: Segment
+  1: banlane
+  2: chidan
+  3: dung
+  4: matduong
+  5: mepduong
+  6: ngatu
+  7: vachgiua
+  8: vatcan

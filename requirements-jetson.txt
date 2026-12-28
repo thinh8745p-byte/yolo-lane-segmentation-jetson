@@ -1,0 +1,4 @@
+# Cai them cac goi nay khi trien khai tren NVIDIA Jetson Nano
+pyserial>=3.5
+Jetson.GPIO>=2.1.0
+RPi-GPIO-i2c-LCD>=0.1.0
